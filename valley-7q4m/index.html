@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Valley That Stopped</title>
+<title>The Builder's Notebook</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <style>
 /* VOICE a quiet indie game
-   IDEA an engineer's squared-paper notebook carried through a frozen valley
+   IDEA an ancient builder's squared-paper notebook carried through a worn-out valley
    PICTURE the living 3D valley, full bleed
    COLOUR squared paper white-green, ink teal, vermilion, brass
    TYPE Averia Serif Libre + Alegreya Sans
@@ -36,7 +36,7 @@ input,textarea,select{font:500 18px/1.3 "Alegreya Sans",system-ui,sans-serif;col
 .lb{position:absolute;left:0;top:0;white-space:nowrap;will-change:transform}
 .lb>div{transform:translate(-50%,-100%);background:var(--paper);border-radius:8px;padding:4px 11px;box-shadow:0 2px 0 #a9bdb8,0 3px 9px rgba(12,32,38,.28);font-size:15px;line-height:1.25;text-align:center}
 .lb b{font-family:"Averia Serif Libre",serif;font-size:16px;display:block}.lb .pips{color:var(--dim)}.lb.part>div{font-size:18px;padding:7px 13px;border:2px solid var(--brass)}.lb.part.hov>div,.lb.site.hov>div{background:#fff3cf}
-.lb.sign>div{background:none;box-shadow:none;color:#fff;font-weight:700;font-size:18px;text-shadow:0 1px 4px #000}.lb.prompt>div{background:var(--ink);color:#fff;font-weight:700}.lb.prompt kbd{margin-right:7px;font-size:13px}
+.lb.hi{z-index:2}.lb.hi>div{background:#fff;font-size:16px;font-weight:500;border-radius:14px;padding:6px 13px}.lb.sign>div{background:none;box-shadow:none;color:#fff;font-weight:700;font-size:18px;text-shadow:0 1px 4px #000}.lb.prompt>div{background:var(--ink);color:#fff;font-weight:700}.lb.prompt kbd{margin-right:7px;font-size:13px}
 /* task slip */
 #task{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(760px,calc(100vw - 28px));padding:14px 18px;z-index:6}
 #task .q{font-size:19px;line-height:1.5;padding:4px 8px}#task .tex{font-size:21px;overflow-x:auto;overflow-y:hidden;padding:6px 8px}#task .read{font-size:18px;min-height:32px;padding:3px 8px;margin:6px 0;color:var(--ink)}#task .msg{padding:3px 8px;min-height:30px;flex:1 1 300px}.rl{display:flex;justify-content:space-between;align-items:center;padding-right:8px}
@@ -100,8 +100,8 @@ i.solid{background:var(--s-solid);border-color:var(--s-solid)!important}i.going{
 <div id="task" class="paper" hidden></div><div id="say" class="paper" hidden role="button" tabindex="0"></div><div id="card" class="paper" hidden role="dialog"></div><div id="page" class="paper" hidden></div>
 <aside id="look" class="paper" hidden></aside>
 <div id="book" class="paper" hidden></div><div id="paper" class="paper" hidden></div><div id="toast" class="paper off" role="status"></div>
-<div id="title"><h1>The Valley That Stopped</h1><p>At two minutes to midnight the windmill froze, the river froze, and the engineer disappeared. His notebook says every machine here runs on calculus.</p><div id="barw"><i id="bar"></i></div><div class="row" id="tgo" hidden><button class="go" id="begin">Walk in</button></div></div>
+<div id="title"><h1>The Builder's Notebook</h1><p>One builder made everything in this valley, centuries ago. It has been falling apart ever since. The notebook survived, and it's full of calculus.</p><div id="barw"><i id="bar"></i></div><div class="row" id="tgo" hidden><button class="go" id="begin">Walk in</button></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script src="models.js"></script>
-<script src="game.js"></script>
+<script src="game.js?v=4"></script>
 </body></html>
